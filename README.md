@@ -1,2 +1,2 @@
-# CS-439-Introduction-to-Data-Science-Project
-This is a repository of our CS 439 group Final Project.
+# About my CS 439 (Introduction to Data Science) class
+This is a showcase for our CS 439 group's final project.
