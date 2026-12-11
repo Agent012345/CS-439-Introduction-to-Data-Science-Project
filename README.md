@@ -10,7 +10,6 @@ This project predicts next week's acute care occupancy rate at New York hospital
 ```
 CS-439-Introduction-to-Data-Science-Project/
 ├── README.md
-├── team_log.md        # dated record of decisions and hand-offs
 ├── data/
 │   ├── raw/           # original downloaded files (included)
 │   └── processed/     # files created by the notebooks
